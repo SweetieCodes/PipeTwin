@@ -42,7 +42,6 @@ def save(fig, name):
 
 
 def heading(fig, title, subtitle=None):
-    fig.text(.055, .965, 'P I P E T W I N', fontsize=11, color=TEAL, weight='bold')
     fig.text(.055, .912, title, fontsize=23, weight='bold')
     if subtitle:
         fig.text(.055, .855, subtitle, fontsize=10.5, color=MUTED)
