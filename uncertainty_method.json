@@ -1,0 +1,237 @@
+{
+  "method": "fixed_conditional_scenario_envelope_v1",
+  "interval_kind": "scenario_envelope_not_calibrated",
+  "calibrated_coverage": false,
+  "coverage_probability": null,
+  "future_labels_used": false,
+  "parameter_fitting": false,
+  "scenario_definitions": [
+    {
+      "name": "clean",
+      "kind": "unchanged",
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "bias_-1",
+      "kind": "common_thickness_bias",
+      "offset_mm": -0.1,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "bias_+1",
+      "kind": "common_thickness_bias",
+      "offset_mm": 0.1,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "drift_-1",
+      "kind": "sinusoidal_thickness_drift",
+      "amplitude_mm": -0.05,
+      "wavelength_m": 80,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "drift_+1",
+      "kind": "sinusoidal_thickness_drift",
+      "amplitude_mm": 0.05,
+      "wavelength_m": 80,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "cell_noise_17",
+      "kind": "shared_cell_gaussian_noise",
+      "sigma_mm": 0.03,
+      "cell_length_m": 1,
+      "cell_angle_deg": 30,
+      "seed": 17,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "cell_noise_29",
+      "kind": "shared_cell_gaussian_noise",
+      "sigma_mm": 0.03,
+      "cell_length_m": 1,
+      "cell_angle_deg": 30,
+      "seed": 29,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "cell_noise_43",
+      "kind": "shared_cell_gaussian_noise",
+      "sigma_mm": 0.03,
+      "cell_length_m": 1,
+      "cell_angle_deg": 30,
+      "seed": 43,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "coordinate_shift_-0.25",
+      "kind": "coordinate_translation",
+      "offset_m": -0.25,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "coordinate_shift_+0.25",
+      "kind": "coordinate_translation",
+      "offset_m": 0.25,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "block_dropout_17",
+      "kind": "spatial_block_dropout",
+      "block_length_m": 20,
+      "probability": 0.1,
+      "seed": 17,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "block_dropout_29",
+      "kind": "spatial_block_dropout",
+      "block_length_m": 20,
+      "probability": 0.1,
+      "seed": 29,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "block_dropout_43",
+      "kind": "spatial_block_dropout",
+      "block_length_m": 20,
+      "probability": 0.1,
+      "seed": 43,
+      "cases": [
+        "case_1",
+        "case_2"
+      ]
+    },
+    {
+      "name": "cold_donor_q25",
+      "kind": "same_wall_donor_level",
+      "cases": [
+        "case_2"
+      ],
+      "donor_quantile": 0.25,
+      "level_mm": 2.76,
+      "height_shape": "unchanged"
+    },
+    {
+      "name": "cold_donor_q75",
+      "kind": "same_wall_donor_level",
+      "cases": [
+        "case_2"
+      ],
+      "donor_quantile": 0.75,
+      "level_mm": 3.68,
+      "height_shape": "unchanged"
+    }
+  ],
+  "point_rounding_decimals": 4,
+  "negative_perturbed_thickness": "clip_to_zero",
+  "envelope": "minimum and maximum over declared case scenarios, extended to include the rounded point",
+  "percentiles": "linear empirical 10th/90th percentiles over scenario predictions; not future-thickness quantiles",
+  "weights": "Each applicable named scenario contributes once; no estimated scenario probabilities",
+  "scope": "Only final history/cold-prior sensitivity with frozen upstream; not full-model or future-error uncertainty",
+  "excluded_uncertainty": [
+    "upstream training variation",
+    "unknown future process changes",
+    "unmeasured chemistry",
+    "instrument errors outside the declared scenarios",
+    "case-specific bias not represented by donor variation"
+  ],
+  "case_donor_levels": {
+    "case_1": null,
+    "case_2": {
+      "nominal_wall_mm": 4.5,
+      "donor_segments": 397,
+      "donor_pipes": 5,
+      "latest_donor_available": "2014-12-28 00:00:00",
+      "cutoff_exclusive": "2022-07-01",
+      "point_level_mm": 3.0958564231738035,
+      "q25_level_mm": 2.76,
+      "q75_level_mm": 3.68,
+      "interpretation": "Empirical variation among past same-wall donor segment ratios, not future case quantiles"
+    }
+  },
+  "case_scenario_counts": {
+    "case_1": 13,
+    "case_2": 15
+  },
+  "causal_ingestion": {
+    "input_rows": 48291,
+    "cutoff_exclusive": "2023-12-01T00:00:00",
+    "clock_eligible_rows": 44873,
+    "invalid_clock_rows": 0,
+    "availability_before_inspection_rows": 0,
+    "known_unavailable_rows": 3418,
+    "identity_key": [
+      "id",
+      "inspection_at",
+      "row_id"
+    ],
+    "extra_columns_ignored": [],
+    "duplicate_copies_removed": 0,
+    "canonical_rows": 44873,
+    "scope": "Only eligible known normalized payload; distinct observation IDs retained",
+    "compared_payload_columns": [
+      "id",
+      "row_id",
+      "inspection_at",
+      "available_at",
+      "distance_m",
+      "wall_mm",
+      "label_mm",
+      "angle_deg",
+      "feature_length_mm",
+      "feature_width_mm",
+      "description",
+      "defect_type",
+      "is_cluster",
+      "is_beyond_pot"
+    ]
+  },
+  "source_forecast_sha256": {
+    "case_1_base.csv": "709480973e7b371312c306b2272570da75898cd7393adf51efb9e44502ee9bd6",
+    "case_2_base.csv": "941181abdd4657f486e625b221790b37abec520c92974cebd6ec4df757e9939f"
+  },
+  "raw_input_sha256": {
+    "pot_south.csv": "c613a97a4e3d8b33e3ef2357caa98dd5fd6dbedefc8f52c8fa28a80ea29bf9e8",
+    "altitudes_south.csv": "2b3f5d05d34fff4ff066e9c3da9d47ad5bed0323de08be94b4ab4c06f967947c",
+    "vtd_south_train.csv": "e4cae76524ea06e44bf5e315f99786f655cebc5fe8206871da4fb70ef8f687b2",
+    "tech_mode_for_embedings_with_length_with_temperatures_ids16.csv": "560ba4c56429ae07969385a161e9d1b9665399af728e6d29f66d6e26cb227134"
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve release checksums across Windows, Linux and Colab clones.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

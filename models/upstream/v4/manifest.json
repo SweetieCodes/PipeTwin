@@ -1,0 +1,13 @@
+{
+  "source_labels_available_at_max": "2018-09-23",
+  "source_distinct_segments": {
+    "1250009490": 4,
+    "1250011604": 34,
+    "1250022871": 334
+  },
+  "model_sha256": {
+    "full_global.npz": "c2fa4bf6e42b75da8f7cabb50245418bb61bd4e61242699a3b41e712d85b55af",
+    "position_1250011604.npz": "70672d3bd44815903fd9f4de0f9da38a5f5ae03a67094824edc1578823de5a85",
+    "position_1250022871.npz": "59a53637116ba3ab8a9c6a24f23064726d0f18dbe1a0773429ea6292fe964b9f"
+  }
+}

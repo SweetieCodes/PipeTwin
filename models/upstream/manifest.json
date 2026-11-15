@@ -1,0 +1,30 @@
+{
+  "scope": "Frozen numerical weights and optional temporal feature snapshots; no executable pickle payloads",
+  "files": {
+    "case_1_inputs.csv.gz": "16582de0978cca5c606d73ad83e35056501d8116b000cfd39547c92d5e03cd8e",
+    "case_2_inputs.csv.gz": "61d55680b1a20a6aba56c58fb75c96bb24e892850834ed91aa9fcfa730366dbf",
+    "et_42_fold1.npz": "0fb2bef23d81491cdab33209edbe842f7b52b9827bc7a9df6948ad1b7f228c7a",
+    "et_7_fold1.npz": "e796f7065008c7139e9420adbc705f55d08998a457a304e9f081bcfc2a838977",
+    "fold0/h2_42.npz": "9e68f90fdc1ba3007ed8d93d7ed93eeb5c5a02ce09df7aa31fd9b9122c6c9782",
+    "fold0/h2_7.npz": "0e78d1683118fff22a929583bd09ba96e99201ae6a064f52ae0a429e38dcd09f",
+    "fold0/test.csv.gz": "4f18761828918c9c9563421903616537bfb8a87ba0655e6d0e542d3ce841d2b5",
+    "fold0/train.csv.gz": "d76644390b110ae08df5dd1103e9e0f81b74959410aaa819b1c6bf164a0615e6",
+    "fold1/h2_42.npz": "8beb8960199f9f76790faf4a5c1b201c04b3d7396d825a600d7fe0066e0b9862",
+    "fold1/h2_7.npz": "1f2256ca185fed31c00b1c42f1f144850050b6a31fd00fe6c195f58e26697dc1",
+    "fold1/test.csv.gz": "b572a717945537ac90eb4f39cac50563c23996bf68bc44fbe1139945af01969b",
+    "fold1/train.csv.gz": "8f6df79fe31eb7ec1941639566cd4bc6018245941fd4f79f6e20b03dc0f1fef2",
+    "raw_source_sha256.json": "8e3ea8398c9cd98436e2b930cc6b3619c87e29bce7409fab3b187387b92b5e0c",
+    "v2/global_records.npz": "5e46f068516bf88032e23a45a9b42a99f42afa1c14ba0aa60ac8a1ffc60c8028",
+    "v2/manifest.json": "aef1ccb428ea480b24fc8d42e8b053a4803447df40968a1d21905d76ab418dc8",
+    "v2/records_1250011604.npz": "925f7f08db9dce9ed39c0663e3bdc0c22a9210ae98fa9a2bfff48a83ca8a11f9",
+    "v2/records_1250022871.npz": "0a5262dfa1e0024057b44be4368dcf230e04e67dab45e49991b2722cd4a9eb7e",
+    "v3/manifest.json": "ae48735615f2e6ba790b91eb824402cae0769892d9077019d4c8433a1bafdd7c",
+    "v3/records_global_raw.npz": "06014354ec6d8dd0c0835f3948fb78c08e0f51d6ae4d216f6948d2dddf76cda5",
+    "v3/temporal_raw_42_fold1.npz": "2e5d4bca68531b45427fb8a82d15467dca690c9c2795f4604735f8b206086a99",
+    "v3/temporal_raw_7_fold1.npz": "1dbfa2fc0851eb318d586af343a3fb5a3b850dba6fb072a160b9686266b45ec9",
+    "v4/full_global.npz": "c2fa4bf6e42b75da8f7cabb50245418bb61bd4e61242699a3b41e712d85b55af",
+    "v4/manifest.json": "c80a343bb3a5c57d5c03f44fea694f3d02bc53033b1e86b8e8c3ef5eda0cbe2e",
+    "v4/position_1250011604.npz": "70672d3bd44815903fd9f4de0f9da38a5f5ae03a67094824edc1578823de5a85",
+    "v4/position_1250022871.npz": "59a53637116ba3ab8a9c6a24f23064726d0f18dbe1a0773429ea6292fe964b9f"
+  }
+}

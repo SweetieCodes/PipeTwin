@@ -1,0 +1,10 @@
+# Tested direct dependencies; Python 3.12.14; CPU.
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+torch==2.7.1
+matplotlib==3.11.2
+threadpoolctl==3.8.0
+pytest==9.2.0

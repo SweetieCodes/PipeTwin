@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipetwin"
+version = "1.0.0"
+description = "Temporal pipeline wall-thickness forecasting with reproducible evidence"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2,<3", "pandas>=2.2,<4", "scipy>=1.13,<2", "scikit-learn>=1.5,<2", "matplotlib>=3.9,<4", "threadpoolctl>=3,<4", "catboost>=1.2,<2", "torch>=2.7,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["pipetwin*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

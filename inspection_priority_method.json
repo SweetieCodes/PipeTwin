@@ -1,0 +1,11 @@
+{
+  "global_budget": 200,
+  "case_budgets": {
+    "case_1": 53,
+    "case_2": 148
+  },
+  "quota_rule": "ceil(0.1*N); separate case lists sum to201, global list is exactly200",
+  "tie_break": "segment_id within case; id then segment_id across cases",
+  "interpretation": "Inspection prioritization proxy, not calibrated failure probability or remaining-life estimate",
+  "global_comparability": "Normalized wall fractions compare distinct dates and models; use separate case lists for case-level operations"
+}

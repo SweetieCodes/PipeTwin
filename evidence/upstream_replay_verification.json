@@ -1,0 +1,89 @@
+{
+  "raw_native_replay": {
+    "base_v2": {
+      "rows": 635,
+      "max_delta_mm": 3.085003896785565e-08,
+      "round4_exact": true,
+      "label_mask_exact": true
+    },
+    "base_v3": {
+      "rows": 635,
+      "max_delta_mm": 4.2788789400560745e-08,
+      "round4_exact": true,
+      "label_mask_exact": true
+    },
+    "base_v4": {
+      "rows": 635,
+      "max_delta_mm": 4.7626969035263755e-08,
+      "round4_exact": true,
+      "label_mask_exact": true
+    },
+    "case_1_prediction_mm": {
+      "rows": 525,
+      "max_delta_mm": 6.146731212908207e-08,
+      "round4_exact": true
+    },
+    "case_1_v2_prediction_mm": {
+      "rows": 525,
+      "max_delta_mm": 6.146731212908207e-08,
+      "round4_exact": true
+    },
+    "case_2_prediction_mm": {
+      "rows": 1475,
+      "max_delta_mm": 1.1175870895385742e-08,
+      "round4_exact": true
+    },
+    "case_2_v2_prediction_mm": {
+      "rows": 1475,
+      "max_delta_mm": 1.1175870895385742e-08,
+      "round4_exact": true
+    }
+  },
+  "extraction_vs_original_current_arithmetic_max_delta_mm": {
+    "v2": 8.881784197001252e-16,
+    "v3": 8.881784197001252e-16,
+    "v4": 8.881784197001252e-16,
+    "case_1_v2_prediction_mm": 8.881784197001252e-16,
+    "case_1_prediction_mm": 8.881784197001252e-16,
+    "case_2_v2_prediction_mm": 8.881784197001252e-16,
+    "case_2_prediction_mm": 8.881784197001252e-16
+  },
+  "mode": "native trained-weight replay with raw feature regeneration; H1 refit from historical features, graph and residual weights loaded",
+  "source_files": {
+    "pipetwin/upstream.py": "c05687a70faad652a5adaa2644c5224942101fad01ebaa0d9a4200beb8a9b2ab",
+    "pipetwin/upstream_common.py": "fcd2bc4f393e988ffce7ae48ad562d1447df28a004566b5778c69e0d8c24f33f",
+    "pipetwin/upstream_features.py": "e85134f308ae913d8085f2e6872be89df0b47b7ceea669771735516acd3cc30a",
+    "pipetwin/upstream_graph.py": "34dfc46d829b5371b322895c5db5315e013c0ca4dcfeee7393115eae2110f36a",
+    "pipetwin/upstream_heads.py": "e693b153b6f41f768056644c6d2f26dda3169d99337bfc0df675e4a2cf0118b0",
+    "pipetwin/upstream_prepare.py": "c591442bcf7ffed8413d80b2087235d97ea58d2a98b3bec03ab6d78a151afde4",
+    "pipetwin/upstream_quality.py": "ccebca6d5859e8ef4cefcff27ab77abdb177247871d814b3a37036c885143462",
+    "pipetwin/upstream_trees.py": "0b0a0baf5b5624fc9abc63932d36703afbb6e8fa2d4bb6a098df895a99d10c48",
+    "pipetwin/upstream_validation.py": "6cde19f48313e2d2217f366137fca8019325fd717a8737ce7571f3cf9b60b2d4"
+  },
+  "raw_provenance": {
+    "rebuilt_from_raw": true,
+    "raw_input_sha256": {
+      "pot_south.csv": "c613a97a4e3d8b33e3ef2357caa98dd5fd6dbedefc8f52c8fa28a80ea29bf9e8",
+      "altitudes_south.csv": "2b3f5d05d34fff4ff066e9c3da9d47ad5bed0323de08be94b4ab4c06f967947c",
+      "vtd_south_train.csv": "e4cae76524ea06e44bf5e315f99786f655cebc5fe8206871da4fb70ef8f687b2",
+      "tech_mode_for_embedings_with_length_with_temperatures_ids16.csv": "560ba4c56429ae07969385a161e9d1b9665399af728e6d29f66d6e26cb227134"
+    },
+    "temporal_folds": [
+      {
+        "fold": "fold0",
+        "cutoff": "2022-07-06 00:00:00",
+        "training_rows": 580,
+        "query_rows": 580,
+        "training_latest_available": "2018-09-23 00:00:00"
+      },
+      {
+        "fold": "fold1",
+        "cutoff": "2023-12-01 00:00:00",
+        "training_rows": 3345,
+        "query_rows": 55,
+        "training_latest_available": "2023-08-12 00:00:00"
+      }
+    ],
+    "case_targets_read": false
+  }
+}

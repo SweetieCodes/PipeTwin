@@ -1,0 +1,9 @@
+{
+  "record_labels_available_at_max": "2018-09-23",
+  "temporal_labels_available_at_max": "2022-07-06",
+  "model_sha256": {
+    "records_global_raw.npz": "06014354ec6d8dd0c0835f3948fb78c08e0f51d6ae4d216f6948d2dddf76cda5",
+    "temporal_raw_42_fold1.npz": "2e5d4bca68531b45427fb8a82d15467dca690c9c2795f4604735f8b206086a99",
+    "temporal_raw_7_fold1.npz": "1dbfa2fc0851eb318d586af343a3fb5a3b850dba6fb072a160b9686266b45ec9"
+  }
+}

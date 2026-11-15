@@ -1,0 +1,246 @@
+{
+  "scope": "Fixed-case inference; upstream models frozen; no hyperparameter selection",
+  "development_max_delta_mm": 3.554580096931659e-08,
+  "tolerance_mm": 1e-07,
+  "randomness": {
+    "seed": 42,
+    "ensemble_seeds": [
+      42,
+      7
+    ],
+    "device": "cpu",
+    "selection": "No tuning at inference"
+  },
+  "submission_values_exact": true,
+  "metrics": {
+    "macro": {
+      "mae": 0.21814081622003084,
+      "mse": 0.09729308581272511,
+      "rmse": 0.2843230372078635,
+      "thin10_mae": 0.4046263560271235,
+      "signed_pearson_r": 0.6389048828371784,
+      "pearson_r2": 0.4746014919021234,
+      "sqrt_macro_mse": 0.3119183960793674,
+      "pipe_date_units": 5,
+      "target_dates": 2,
+      "thin10_positive_error_mm": 0.4046263560271235,
+      "lowest10_recall": 0.638235294117647,
+      "r2": 0.42379803079217643
+    },
+    "per_pipe_date": [
+      {
+        "target_date": "2022-07-06",
+        "id": "1250009490",
+        "grid_rows": 5,
+        "observed_rows": 5,
+        "mae": 0.07881989005982053,
+        "mse": 0.017682017161360895,
+        "rmse": 0.13297374613569737,
+        "thin10_mae": 0.0014325260488456948,
+        "signed_pearson_r": 0.9573117841904866,
+        "pearson_r2": 0.9164458521499728,
+        "mean_signed_error_mm": -0.05047777689726356,
+        "thin10_positive_error_mm": 0.0014325260488456948,
+        "lowest10_recall": 1.0,
+        "lowest10_k": 1,
+        "r2": 0.897824882342358,
+        "lowest10_hits": 1
+      },
+      {
+        "target_date": "2022-07-06",
+        "id": "1250011604",
+        "grid_rows": 50,
+        "observed_rows": 48,
+        "mae": 0.28160019508130013,
+        "mse": 0.11735734478981823,
+        "rmse": 0.34257458281346304,
+        "thin10_mae": 0.4354773612467029,
+        "signed_pearson_r": 0.3065451082313316,
+        "pearson_r2": 0.09396990338055879,
+        "mean_signed_error_mm": -0.07193317567266028,
+        "thin10_positive_error_mm": 0.4354773612467029,
+        "lowest10_recall": 0.2,
+        "lowest10_k": 5,
+        "r2": 0.043260850011672236,
+        "lowest10_hits": 1
+      },
+      {
+        "target_date": "2022-07-06",
+        "id": "1250022871",
+        "grid_rows": 525,
+        "observed_rows": 508,
+        "mae": 0.38684396379799657,
+        "mse": 0.24856344287738086,
+        "rmse": 0.4985613732303986,
+        "thin10_mae": 0.9764011081106327,
+        "signed_pearson_r": 0.5981180698411198,
+        "pearson_r2": 0.35774522547046667,
+        "mean_signed_error_mm": -0.05462546864974575,
+        "thin10_positive_error_mm": 0.9764011081106327,
+        "lowest10_recall": 0.5294117647058824,
+        "lowest10_k": 51,
+        "r2": 0.19014935760960017,
+        "lowest10_hits": 27
+      },
+      {
+        "target_date": "2023-12-01",
+        "id": "1250009490",
+        "grid_rows": 5,
+        "observed_rows": 5,
+        "mae": 0.1310606733973348,
+        "mse": 0.02529003486430061,
+        "rmse": 0.15902840898500056,
+        "thin10_mae": 0.02693844210248475,
+        "signed_pearson_r": 0.904742442151525,
+        "pearson_r2": 0.8185588866303055,
+        "mean_signed_error_mm": 0.016895634820484416,
+        "thin10_positive_error_mm": 0.02693844210248475,
+        "lowest10_recall": 1.0,
+        "lowest10_k": 1,
+        "r2": 0.8155304686912775,
+        "lowest10_hits": 1
+      },
+      {
+        "target_date": "2023-12-01",
+        "id": "1250011604",
+        "grid_rows": 50,
+        "observed_rows": 48,
+        "mae": 0.2433265588567103,
+        "mse": 0.1081471051675598,
+        "rmse": 0.32885727172674745,
+        "thin10_mae": 0.6493596517352218,
+        "signed_pearson_r": 0.4095604476885628,
+        "pearson_r2": 0.167739760310856,
+        "mean_signed_error_mm": 0.07162029799064816,
+        "thin10_positive_error_mm": 0.6493596517352218,
+        "lowest10_recall": 0.4,
+        "lowest10_k": 5,
+        "r2": 0.12550492783500777,
+        "lowest10_hits": 2
+      }
+    ]
+  },
+  "inputs_sha256": {
+    "pot_south.csv": "c613a97a4e3d8b33e3ef2357caa98dd5fd6dbedefc8f52c8fa28a80ea29bf9e8",
+    "altitudes_south.csv": "2b3f5d05d34fff4ff066e9c3da9d47ad5bed0323de08be94b4ab4c06f967947c",
+    "vtd_south_train.csv": "e4cae76524ea06e44bf5e315f99786f655cebc5fe8206871da4fb70ef8f687b2",
+    "tech_mode_for_embedings_with_length_with_temperatures_ids16.csv": "560ba4c56429ae07969385a161e9d1b9665399af728e6d29f66d6e26cb227134"
+  },
+  "upstream_sha256": {
+    "base_v2.csv.gz": "5c9d2c740c53bb7f6ac2fb393ba38dfe23a1947fde13639b24993b8f9bce245f",
+    "base_v3.csv.gz": "389e8f799324ee389d4839899e0fb6ff886ad648fe090382e9294d38aeebaf61",
+    "base_v4.csv.gz": "11443f887dec7533ea8e01f074067f9de8877760a04c56cd65b3d136f2aeb7f1",
+    "case_1_base.csv": "3f6adaccc5c6d865e0a09a6ab15b2d8b4a94221a68ff80b6341156f5a27c9a16",
+    "case_2_base.csv": "8f80e599bd463166d4a9c14901ee865ee8823b2e51a52d2b5a5d1cecc33b1980"
+  },
+  "history_diagnostics": [
+    {
+      "input_rows": 48291,
+      "cutoff_exclusive": "2022-07-06T00:00:00",
+      "clock_eligible_rows": 16007,
+      "invalid_clock_rows": 0,
+      "availability_before_inspection_rows": 0,
+      "known_unavailable_rows": 32284,
+      "identity_key": [
+        "id",
+        "inspection_at",
+        "row_id"
+      ],
+      "extra_columns_ignored": [],
+      "duplicate_copies_removed": 0,
+      "canonical_rows": 16007,
+      "scope": "Only eligible known normalized payload; distinct observation IDs retained",
+      "compared_payload_columns": [
+        "id",
+        "row_id",
+        "inspection_at",
+        "available_at",
+        "distance_m",
+        "wall_mm",
+        "label_mm",
+        "angle_deg",
+        "feature_length_mm",
+        "feature_width_mm",
+        "description",
+        "defect_type",
+        "is_cluster",
+        "is_beyond_pot"
+      ],
+      "assigned_rows": 15929,
+      "quarantined_rows": 78,
+      "quarantine_reasons": {
+        "invalid_label": 52,
+        "source_out_of_bounds": 26,
+        "outside_length": 26
+      },
+      "quarantine_count_note": "Individual reasons may overlap within a row"
+    },
+    {
+      "input_rows": 48291,
+      "cutoff_exclusive": "2023-12-01T00:00:00",
+      "clock_eligible_rows": 44873,
+      "invalid_clock_rows": 0,
+      "availability_before_inspection_rows": 0,
+      "known_unavailable_rows": 3418,
+      "identity_key": [
+        "id",
+        "inspection_at",
+        "row_id"
+      ],
+      "extra_columns_ignored": [],
+      "duplicate_copies_removed": 0,
+      "canonical_rows": 44873,
+      "scope": "Only eligible known normalized payload; distinct observation IDs retained",
+      "compared_payload_columns": [
+        "id",
+        "row_id",
+        "inspection_at",
+        "available_at",
+        "distance_m",
+        "wall_mm",
+        "label_mm",
+        "angle_deg",
+        "feature_length_mm",
+        "feature_width_mm",
+        "description",
+        "defect_type",
+        "is_cluster",
+        "is_beyond_pot"
+      ],
+      "assigned_rows": 44587,
+      "quarantined_rows": 286,
+      "quarantine_reasons": {
+        "invalid_label": 259,
+        "source_out_of_bounds": 27,
+        "outside_length": 27
+      },
+      "quarantine_count_note": "Individual reasons may overlap within a row"
+    }
+  ],
+  "publication": {
+    "published": false,
+    "reason": "already_identical",
+    "sha256": "0ce6175ef5d715f99a31dbe6ae4cd3b3316b036e1cbe40a45859ec8982c01a97"
+  },
+  "runtime": {
+    "device": "cpu",
+    "seconds": {
+      "raw_native_models": 44.06844220001949,
+      "final_csv": 7.36646990000736,
+      "inspection_priority": 5.097169600019697,
+      "scenario_uncertainty": 23.86343929998111
+    },
+    "total_seconds": 80.39552100002766
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows",
+    "device": "cpu",
+    "gpu_required": false,
+    "tested_colab": false
+  },
+  "range_output_rows": 2000,
+  "range_native_vs_frozen_max_delta_mm": 2.1805942829189462e-08,
+  "priority_bytes_exact": true,
+  "tests_passed": 66
+}
